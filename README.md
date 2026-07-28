@@ -1,7 +1,7 @@
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=gradient&customColorList=12,20,24,30&text=Muhammad%20Usman&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20|%20AI%20Agent%20Builder&descAlignY=58&descSize=18"/>
-
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arifhaxn/arifhaxn/main/dark.svg">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=3200&pause=800&color=6C63FF&center=true&vCenter=true&width=720&lines=%F0%9F%9A%80+Full-Stack+Web+Developer;%F0%9F%8E%93+BS+Software+Engineering+Student+%40+CUST;%F0%9F%A4%96+AI+Agent+%26+Automation+Developer;%F0%9F%92%BC+Freelance+Web+%26+AI+Solutions+Builder"/>
 
 <br>
