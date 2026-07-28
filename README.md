@@ -1,186 +1,75 @@
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arifhaxn/arifhaxn/main/dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arifhaxn/arifhaxn/main/light.svg">
+  <img alt="Arif Hasan" src="https://raw.githubusercontent.com/arifhaxn/arifhaxn/main/light.svg">
+</picture>
+
+<!-- ===== GITHUB STATS ===== -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=gradient&customColorList=12,20,24,30&text=Muhammad%20Usman&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20|%20AI%20Agent%20Builder&descAlignY=58&descSize=18"/>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arifhaxn/arifhaxn/main/dark.svg">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=3200&pause=800&color=6C63FF&center=true&vCenter=true&width=720&lines=%F0%9F%9A%80+Full-Stack+Web+Developer;%F0%9F%8E%93+BS+Software+Engineering+Student+%40+CUST;%F0%9F%A4%96+AI+Agent+%26+Automation+Developer;%F0%9F%92%BC+Freelance+Web+%26+AI+Solutions+Builder"/>
+<!-- Streak — full width -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=arifhaxn&hide_border=true&background=0A101F&stroke=22D3EE&ring=A78BFA&fire=10B981&currStreakLabel=22D3EE&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&titleColor=22D3EE&card_width=1180" />
+  <img width="100%" src="https://streak-stats.demolab.com/?user=arifhaxn&hide_border=true&background=FFFFFF&stroke=0891B2&ring=7C3AED&fire=059669&currStreakLabel=0891B2&sideLabels=475569&currStreakNum=0F172A&sideNums=0F172A&dates=94A3B8&titleColor=0891B2&card_width=1180" alt="Arif's streak" />
+</picture>
 
-<br>
+<br/>
 
-<img src="https://komarev.com/ghpvc/?username=usaaman&style=for-the-badge&color=00C6FF&label=PROFILE+VIEWS"/>
+<!-- Stats + Top languages — side by side -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-rosy-28.vercel.app/api?username=arifhaxn&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide_border=true&title_color=22D3EE&icon_color=A78BFA&text_color=94A3B8&bg_color=0A101F&card_width=500" />
+  <img width="49%" src="https://github-readme-stats-sigma-rosy-28.vercel.app/api?username=arifhaxn&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide_border=true&title_color=0891B2&icon_color=7C3AED&text_color=0F172A&bg_color=FFFFFF&card_width=500" alt="Arif's GitHub stats" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-rosy-28.vercel.app/api/top-langs/?username=arifhaxn&layout=compact&langs_count=8&hide_border=true&title_color=22D3EE&text_color=94A3B8&bg_color=0A101F&card_width=500" />
+  <img width="49%" src="https://github-readme-stats-sigma-rosy-28.vercel.app/api/top-langs/?username=arifhaxn&layout=compact&langs_count=8&hide_border=true&title_color=0891B2&text_color=0F172A&bg_color=FFFFFF&card_width=500" alt="Top languages" />
+</picture>
 
-<a href="https://www.linkedin.com/in/muhammad-usman-a76984378/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin"/>
+</div>
+
+<!-- ===== CONTRIBUTION SNAKE ===== -->
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arifhaxn/arifhaxn/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arifhaxn/arifhaxn/output/snake-light.svg" />
+  <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/arifhaxn/arifhaxn/output/snake-light.svg" />
+</picture>
+
+</div>
+
+<!-- ===== END SNAKE ===== -->
+<br/>
+<br/>
+<div align="center">
+<img width="100%" src="https://raw.githubusercontent.com/arifhaxn/arifhaxn/projects/projects.svg" alt="Projects" />
+</div>
+
+<!-- ===== SOCIAL BADGES ===== -->
+<br/>
+<div align="center">
+
+<a href="https://www.linkedin.com/in/arif-hasan-672249358/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A101F?style=for-the-badge&logoColor=white&labelColor=0A101F&logo=data:image/svg+xml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiBmaWxsPSJ3aGl0ZSI+PHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyNSAweiIvPjwvc3ZnPg==" alt="LinkedIn" />
 </a>
-
-</div>
-
----
-
-
-# 👨‍💻 About Me
-
-<img align="right" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
-
-- 🎓 **BS Software Engineering** @ cust
-- 💼 **Full-Stack Web Developer**
-- 🤖 **AI Agent & Chatbot Builder**
-- 🚀 Passionate about scalable web apps & automation
-- 🌍 Available for **Freelance & Collaboration**
-
-<br>
-
-### 💡 Currently Learning
-
-`AI Agents` • `RAG` • `Tool Calling` • `ReAct` • `Advanced React`
-
-<br clear="right"/>
-
----
-
-# 🛠 Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind,nodejs,express,firebase,php,mysql,python,cpp,git,github,vscode,figma,vercel,postman&theme=dark"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Groq_AI-F55036?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-6C63FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Tool_Calling-00C6FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Prompt_Engineering-7C3AED?style=for-the-badge"/>
-
-</div>
-
----
-
-# 🚀 What I Build
-
-<div align="center">
-
-| 🌐 Web | 🤖 AI | ⚡ Backend |
-|:------:|:----:|:---------:|
-| Business Websites | AI Chatbots | Firebase |
-| Portfolio Websites | AI Agents | APIs |
-| Dashboards | Automation | MySQL |
-| CMS | RAG Apps | Authentication |
-| Admin Panels | Prompt Engineering | Node.js / Express |
-| Landing Pages | Tool Calling | Deployment (Vercel) |
-
-</div>
-
----
-
-# ⭐ Featured Projects
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### 🩺 MedCore POS
-Pharmacy POS system with inventory management, billing, authentication and a responsive dashboard.
-
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react"/>
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
-
-<a href="https://github.com/usaaman/medcore-pos"><img src="https://img.shields.io/badge/View_Code-181717?style=flat-square&logo=github"/></a>
-
-</td>
-<td width="33%" valign="top">
-
-### 💬 AI Chat App
-AI-powered chat app using Groq, with image upload and real-time messaging.
-
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react"/>
-<img src="https://img.shields.io/badge/Groq_AI-F55036?style=flat-square"/>
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
-
-<a href="https://github.com/usaaman/chatapp"><img src="https://img.shields.io/badge/View_Code-181717?style=flat-square&logo=github"/></a>
-<a href="https://chatapp-omega-ten.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-6C63FF?style=flat-square&logo=vercel"/></a>
-
-</td>
-<td width="33%" valign="top">
-
-### 🌐 Portfolio + AI CMS
-Portfolio website with an admin panel, AI chatbot assistant and Firebase backend.
-
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react"/>
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
-<img src="https://img.shields.io/badge/Groq_AI-F55036?style=flat-square"/>
-
-<a href="https://github.com/usaaman/usman-portfolio"><img src="https://img.shields.io/badge/View_Code-181717?style=flat-square&logo=github"/></a>
-<a href="https://usman-portfolio-vert-one.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-6C63FF?style=flat-square&logo=vercel"/></a>
-
-</td>
-</tr>
-</table>
-
----
-
-# 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=usaaman&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&icon_color=00C6FF&text_color=FFFFFF&rank_icon=github&count_private=true"/>
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=usaaman&theme=tokyonight&hide_border=true&background=0D1117&ring=6C63FF&fire=00C6FF&currStreakLabel=00C6FF"/>
-
-<br><br>
-
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=usaaman&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&text_color=FFFFFF&langs_count=8"/>
-
-</div>
-
----
-
-# 📈 Contribution Graph
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=usaaman&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=6C63FF&line=00C6FF&point=FFFFFF"/>
-
-</div>
-
----
-
-# 🎯 2026 Focus
-
-<div align="center">
-
-| 🚀 Building | 📚 Learning | 🎯 Goal |
-|:-----------:|:----------:|:-------:|
-| Full-Stack Apps | AI Agents | Freelancing |
-| Firebase Systems | RAG | SaaS Products |
-| Dashboards | Tool Calling | Open Source |
-
-</div>
-
----
-
-# 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://github.com/usaaman">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+&nbsp;&nbsp;
+<a href="https://www.instagram.com/arifhaxn/">
+  <img src="https://img.shields.io/badge/Instagram-0A101F?style=for-the-badge&logo=instagram&logoColor=A78BFA&labelColor=0A101F" alt="Instagram" />
 </a>
-
-<a href="https://usman-portfolio-vert-one.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=vercel"/>
+&nbsp;&nbsp;
+<a href="https://www.facebook.com/arifhaxnn">
+  <img src="https://img.shields.io/badge/Facebook-0A101F?style=for-the-badge&logo=facebook&logoColor=22D3EE&labelColor=0A101F" alt="Facebook" />
 </a>
-
-<a href="https://www.linkedin.com/in/muhammad-usman-a76984378/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin"/>
+&nbsp;&nbsp;
+<a href="mailto:arifhasan.connect@gmail.com">
+  <img src="https://img.shields.io/badge/Email-0A101F?style=for-the-badge&logo=gmail&logoColor=10B981&labelColor=0A101F" alt="Email" />
 </a>
-
+&nbsp;&nbsp;
 </div>
 
----
+<!-- ===== END SOCIAL BADGES ===== -->
 
-<div align="center">
-
-### ⭐ *"Building modern web applications powered by AI."*
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=gradient&customColorList=24,20,12,30"/>
-
-</div>
+<!-- =================================== -->
