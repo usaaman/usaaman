@@ -8,11 +8,7 @@
 <img src="https://komarev.com/ghpvc/?username=usaaman&style=for-the-badge&color=0E7490&label=VIEWS" alt="Profile views"/>
 </p>
 
-<img src="./assets/portrait.svg" width="360" alt="Animated pixel portrait of Muhammad Usman"/>
-
-<br><br>
-
-<img src="./assets/about.svg" width="100%" alt="About: software engineering student at CUST building full-stack apps and AI agents"/>
+<img src="./assets/about.svg?v=3" width="100%" alt="About Muhammad Usman, with an animated pixel portrait"/>
 
 ## ⚡ Tech Stack
 
