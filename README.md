@@ -3,10 +3,14 @@
 <img src="./assets/hero.svg" width="100%" alt="Muhammad Usman, Full-Stack Developer and AI Agent Builder"/>
 
 <p>
-<a href="https://usman-potfolio-work.vercel.app"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://usman-potfolio-work.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/muhammad-usman-a76984378/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
 <img src="https://komarev.com/ghpvc/?username=usaaman&style=for-the-badge&color=0E7490&label=VIEWS" alt="Profile views"/>
 </p>
+
+<img src="./assets/portrait.svg" width="360" alt="Animated pixel portrait of Muhammad Usman"/>
+
+<br><br>
 
 <img src="./assets/about.svg" width="100%" alt="About: software engineering student at CUST building full-stack apps and AI agents"/>
 
